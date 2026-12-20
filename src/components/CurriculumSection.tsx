@@ -22,7 +22,7 @@ export function CurriculumSection() {
             Five practical modules built for everyday speaking.
           </h2>
           <p className="mt-4 text-base leading-[1.65] text-ink-secondary">
-            Explore what happens across our 44 live sessions—moving systematically from clear sentence construction to confident client calls, presentations, and interviews.
+            Explore what happens across our 45 live sessions—moving systematically from clear sentence construction to confident client calls, presentations, and interviews.
           </p>
         </div>
 
@@ -114,7 +114,7 @@ export function CurriculumSection() {
 
         <div className="mt-16 pt-16 border-t border-line-subtle grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
-            <p className="text-sm font-medium text-brand mb-2">Your 3-Month Progression</p>
+            <p className="text-sm font-medium text-brand mb-2">Your ~4-Month Progression</p>
             <h3 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-ink">
               Steady weekly momentum from foundation to stage readiness.
             </h3>

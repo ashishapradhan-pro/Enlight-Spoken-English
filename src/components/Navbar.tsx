@@ -26,9 +26,14 @@ export function Navbar({ onBookDemo }: NavbarProps) {
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
         <a
           href="#top"
-          className="font-display text-lg font-bold tracking-tight text-ink whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand rounded-sm"
+          className="inline-flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-ink whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand rounded-sm"
         >
-          Enlight Spoken English
+          <img
+            src="/assets/aistudio/ENLIGHT_logo_500_X_500_c36d7e1c.png"
+            alt="Enlight Spoken English logo"
+            className="h-10 w-10 rounded-full object-contain shrink-0"
+          />
+          <span>Enlight Spoken English</span>
         </a>
 
         <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-7">

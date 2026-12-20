@@ -78,13 +78,13 @@ export const CONTACT_INFO = {
 export const HERO_FACTS = [
   {
     value: '4.7 / 5',
-    label: 'Justdial & 4.6 Google rating',
-    detail: 'Nearly 200 verified student reviews',
+    label: 'Google Rating',
+    detail: '195 Google reviews',
   },
   {
-    value: '44 Sessions',
-    label: '3-month flagship track',
-    detail: '55 to 66 hours of live guided practice',
+    value: '45 Sessions',
+    label: '~4-month flagship track',
+    detail: '3 days a week · 45 guided hours',
   },
   {
     value: '10–15',
@@ -92,7 +92,7 @@ export const HERO_FACTS = [
     detail: 'Dedicated speaking time every session',
   },
   {
-    value: '15+ Years',
+    value: '17+ Years',
     label: 'Training & corporate background',
     detail: 'TEFL certified · M.A. in English',
   },
@@ -106,8 +106,8 @@ export const PROGRAMS: ProgramItem[] = [
     category: 'individuals',
     audience: 'Working professionals, graduates & business owners',
     formatLabel: 'Online · Offline · Hybrid',
-    duration: '3 Months · 44 Sessions',
-    schedule: 'Monday – Friday (flexible morning & evening batches)',
+    duration: 'Almost 4 Months · 45 Sessions',
+    schedule: '3 days a week (flexible morning & evening batches)',
     summary:
       'Our flagship "One Course, Many Skills" program combining practical grammar, pronunciation, vocabulary, public speaking, and workplace communication inside a small peer group.',
     highlights: [
@@ -295,7 +295,7 @@ export const LEARNING_TIMELINE: OutcomePhase[] = [
     ],
   },
   {
-    month: 'Month 2',
+    month: 'Months 2–3',
     title: 'Workplace Fluency & Pronunciation',
     focus: 'Expand active expression for emails, client calls, and team meetings.',
     milestones: [
@@ -305,7 +305,7 @@ export const LEARNING_TIMELINE: OutcomePhase[] = [
     ],
   },
   {
-    month: 'Month 3',
+    month: 'Month 4',
     title: 'Stage, GD & Interview Readiness',
     focus: 'Apply everything under real speaking pressure with structured feedback.',
     milestones: [
@@ -329,7 +329,7 @@ export const TRAINER_PROFILE = {
   credentials: [
     { label: 'Education', value: 'M.A. in English (2006)' },
     { label: 'Certification', value: 'International TEFL Certified Trainer' },
-    { label: 'Experience', value: '15+ Years in Corporate & Language Training' },
+    { label: 'Experience', value: '17+ Years in Corporate & Language Training' },
     { label: 'Institute', value: 'Enlight Spoken English, est. 2017' },
   ],
 };
@@ -366,13 +366,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-1',
     question: 'Are batch timings suitable for working professionals?',
     answer:
-      'Yes. Because many learners work corporate or IT schedules, batches run Monday to Friday with morning and evening options. You can choose online, in-person at Karve Nagar, or a hybrid format.',
+      'Yes. Because many learners work corporate or IT schedules, batches run 3 days a week for almost 4 months with morning and evening options. You can choose online, in-person at Karve Nagar, or a hybrid format.',
   },
   {
     id: 'faq-2',
     question: 'How long is the flagship Spoken English course?',
     answer:
-      'The group batch spans 3 months (approximately 44 structured sessions totaling 55 to 66 hours). It covers practical grammar, pronunciation, vocabulary, public speaking, business etiquette, group discussions, and interview preparation.',
+      'The group batch runs 3 days a week for almost 4 months (45 structured sessions, 45 guided hours). It covers practical grammar, pronunciation, vocabulary, public speaking, business etiquette, group discussions, and interview preparation.',
   },
   {
     id: 'faq-3',
@@ -390,7 +390,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-5',
     question: 'Is there speaking practice outside regular class hours?',
     answer:
-      'Yes. Learners join dedicated peer practice groups alongside the 5-day weekly classes, giving you consistent daily speaking reps that help build lasting fluency faster.',
+      'Yes. Learners join dedicated peer practice groups alongside the 3-day weekly classes, giving you consistent speaking reps between sessions so lasting fluency builds faster.',
   },
   {
     id: 'faq-6',

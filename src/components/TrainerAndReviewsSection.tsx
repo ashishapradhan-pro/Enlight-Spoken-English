@@ -1,13 +1,40 @@
+import { useCallback, useState } from 'react';
 import { Star } from 'lucide-react';
-import { STUDENT_REVIEWS, TRAINER_PROFILE } from '../data/siteContent';
+import { TRAINER_PROFILE } from '../data/siteContent';
+import { LiveGoogleReviews, type LiveReviewSummary } from './LiveGoogleReviews';
 
 export function TrainerAndReviewsSection() {
+  const [summary, setSummary] = useState<LiveReviewSummary>({
+    rating: 4.7,
+    userRatingCount: 195,
+    googleMapsUri: null,
+  });
+
+  const handleSummaryLoaded = useCallback((live: LiveReviewSummary) => {
+    setSummary((prev) => ({
+      rating: live.rating ?? prev.rating,
+      userRatingCount: live.userRatingCount ?? prev.userRatingCount,
+      googleMapsUri: live.googleMapsUri ?? prev.googleMapsUri,
+    }));
+  }, []);
+
+  const displayRating = summary.rating !== null ? summary.rating.toFixed(1) : '4.7';
+  const displayCount = summary.userRatingCount ?? 195;
+
   return (
     <>
       <section id="trainer" className="bg-surface py-20 sm:py-24 border-b border-line-subtle">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
             <div className="lg:col-span-5">
+              <div className="mb-7 w-full max-w-[280px] aspect-square rounded-xl overflow-hidden border border-line bg-white">
+                <img
+                  src="/assets/aistudio/Ashish_Pradhan_New_4d434eaa.png"
+                  alt="Ashish Pradhan, Founder and Head Trainer at Enlight Spoken English"
+                  className="w-full h-full object-contain object-bottom"
+                />
+              </div>
+
               <p className="text-sm font-medium text-brand mb-2">Lead Instructor</p>
               <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-bold tracking-[-0.02em] leading-[1.12] text-ink">
                 {TRAINER_PROFILE.name}
@@ -16,7 +43,7 @@ export function TrainerAndReviewsSection() {
                 {TRAINER_PROFILE.role} <span aria-hidden="true" className="mx-1.5">·</span> {TRAINER_PROFILE.location}
               </p>
 
-              <dl className="mt-8 border-t border-line">
+              <dl className="mt-7 border-t border-line">
                 {TRAINER_PROFILE.credentials.map((cred) => (
                   <div
                     key={cred.label}
@@ -61,48 +88,22 @@ export function TrainerAndReviewsSection() {
               </h2>
             </div>
 
-            <div className="flex flex-wrap items-center gap-6 shrink-0">
+            <div className="flex items-center gap-6 shrink-0">
               <div>
                 <div className="flex items-center gap-1.5">
                   <Star className="w-4 h-4 fill-amber-500 text-amber-500" aria-hidden="true" />
-                  <span className="font-display text-xl font-bold text-ink tabular-nums">4.7 / 5</span>
+                  <span className="font-display text-xl font-bold text-ink tabular-nums">
+                    {displayRating} / 5
+                  </span>
                 </div>
                 <div className="text-xs text-ink-muted mt-0.5 tabular-nums">
-                  Justdial · ~200 reviews
-                </div>
-              </div>
-              <div className="h-9 w-px bg-line hidden sm:block" aria-hidden="true" />
-              <div>
-                <div className="flex items-center gap-1.5">
-                  <Star className="w-4 h-4 fill-amber-500 text-amber-500" aria-hidden="true" />
-                  <span className="font-display text-xl font-bold text-ink tabular-nums">4.6 / 5</span>
-                </div>
-                <div className="text-xs text-ink-muted mt-0.5">
-                  Google Reviews rating
+                  Google Rating · {displayCount} reviews
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-            {STUDENT_REVIEWS.map((review) => (
-              <article
-                key={review.id}
-                className="bg-surface border border-line rounded-xl p-6 sm:p-7 flex flex-col justify-between"
-              >
-                <p className="text-[15px] leading-[1.65] text-ink">
-                  “{review.quote}”
-                </p>
-
-                <footer className="mt-6 pt-4 border-t border-line">
-                  <div className="text-sm font-semibold text-ink">{review.authorLabel}</div>
-                  <div className="mt-0.5 text-xs text-ink-muted">
-                    {review.track} <span aria-hidden="true" className="mx-1">·</span> {review.platform}
-                  </div>
-                </footer>
-              </article>
-            ))}
-          </div>
+          <LiveGoogleReviews onSummaryLoaded={handleSummaryLoaded} />
         </div>
       </section>
     </>

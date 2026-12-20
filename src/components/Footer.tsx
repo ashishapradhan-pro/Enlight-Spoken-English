@@ -6,8 +6,13 @@ export function Footer() {
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
         <div className="flex flex-col md:flex-row justify-between gap-10 pb-10 border-b border-line">
           <div className="max-w-sm">
-            <a href="#top" className="font-display text-lg font-bold tracking-tight text-ink">
-              {CONTACT_INFO.brandName}
+            <a href="#top" className="inline-flex items-center gap-3 font-display text-lg font-bold tracking-tight text-ink">
+              <img
+                src="/assets/aistudio/ENLIGHT_logo_500_X_500_c36d7e1c.png"
+                alt="Enlight Spoken English logo"
+                className="h-12 w-12 rounded-full object-contain shrink-0"
+              />
+              <span>{CONTACT_INFO.brandName}</span>
             </a>
             <p className="mt-2.5 text-sm leading-[1.6] text-ink-secondary">
               Practical spoken English, business communication, interview prep, and corporate training in Karve Nagar, Pune and live online since {CONTACT_INFO.establishedYear}.
